@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <link rel="stylesheet" href="font/font-awesome-icon/fontawesome offline docs/css/all.min.css">
+</head>
+<body>
+    <div class="entete">
+        <label for="" class="p1">Blase Shop</label>
+        <label for="" class="p2"><a href="#corp">Accueil</a></label>
+        <label for="" class="p3"><a href="#apropos">A propos</a></label>
+        <label for="" class="p4"><a href="#produit">Produits</a></label>
+        <label for="" class="p5"><a href="#foote">Contact</a></label>
+        <a href="#panie"><i class="fas fa-shopping-basket" id="arrow"></i></a>
+        <input type="text" placeholder="Recherche" id="recherche"><button onclick="vider()" class="x">X</button>   <button onclick="search()"><i class="fas fa-search"></i></button>
+    </div>
+    <div>
+    <div id="page">
+            <div class="corps" id="corp">
+                <br>
+                <h2 class="Mia" >Blase Shop</h4>
+                <h3 class="d">"La musique est notre libèrté"</h3>
+                <p class="s">On est une boutique en ligne qui vend des guitares de toutes sortes</p>
+                <img src="img/48f75e6325c5070cac6f712c3da89da7.jpg" alt="sary" class="fond" >
+            </div>
+        
+        <div id="produit">
+            <div class="basse">
+                <br>
+                <h2 class="titre">guitare basses</h2>
+                <div class="aj"><img src="img/0e60a4c09d62ea005eeb7543bd8aadcc.jpg" alt="">guitare basse 1 <br>prix : 400 000 Ar <br> <button onclick="ajout('guitare basse 1', 400000)"><i class="fas fa-cart-arrow-down"></i></button></div>
+                <div class="aj"><img src="img/914f154eaaf9ff6624bf3b6b2b4eafde.jpg" alt="">guitare basse 2 <br>prix : 500 000 Ar <br> <button onclick="ajout('guitare basse 2', 500000)"><i class="fas fa-cart-arrow-down"></i></button></div>
+                <div class="aj"><img src="img/7eb5f24d747923aaafbc0efb266d0827.jpg" alt="">guitare basse 3 <br>prix : 900 000 Ar <br> <button onclick="ajout('guitare basse 3', 900000)"><i class="fas fa-cart-arrow-down"></i></button></div>
+            </div>
+            <div class="basse">
+                <h2 class="titre">guitare classique</h2>
+                <div class="aj"><img src="img/02686............_3-Z.jpg" alt="">guitare classique 1 <br>prix : 500 000 Ar <br> <button onclick="ajout('guitare classique 1', 500000)"><i class="fas fa-cart-arrow-down"></i></button></div>
+                <div class="aj"><img src="img/601511.jpg" alt="">guitare classique 2 <br>prix : 700 000 Ar <br> <button onclick="ajout('guitare classique 2', 700000)"><i class="fas fa-cart-arrow-down"></i></button></div>
+                <div class="aj"><img src="img/acoustique1.jpg" alt="">guitare classique 3 <br>prix : 1 000 000 Ar <br> <button onclick="ajout('guitare classique 3', 1000000)"><i class="fas fa-cart-arrow-down"></i></button></div>
+            </div>
+            <div class="basse">
+                <h2 class="titre">guitare electro</h2>
+                <div class="aj"><img src="img/American Standard Stratocaster - The Original Strat.jfif" alt="">guitare electro 1 <br>prix : 500 000 Ar <br> <button onclick="ajout('guitare electro 1', 500000)"><i class="fas fa-cart-arrow-down"></i></button></div>
+                <div class="aj"><img src="img/d3.jfif" alt="">guitare electro 2 <br>prix : 600 000 Ar <br> <button onclick="ajout('guitare electro 2', 600000)"><i class="fas fa-cart-arrow-down"></i></button></div>
+                <div class="aj"><img src="img/d5.jfif" alt="">guitare electro 3 <br>prix : 800 000 Ar <br> <button onclick="ajout('guitare electro 3', 800000)"><i class="fas fa-cart-arrow-down"></i></button></div>
+            </div>
+        </div>
+            <div class="basse" id="panie">
+                <br><br>
+                <h2 class="titre">panier</h2>
+                <i id="panier"></i>
+                <p>total : <span id="total">0</span>Ar</p>
+            </div>
+        
+        <div id="apropos" class="basse">
+            <br><br>Bienvenue chez <g style="color: violet;">Blase Shop</g><br>votre destination en ligne pour les guitare de qualité pour musiciens passionnés.<br><br>
+            Notre sélection rigoureuse d'instrument, des modèles pour débutant aux guitare de collection, est le fruit de notre amour pour la musique.<br><br>
+            Nous vous offrons bien plus qu'une simple boutique en ligne : des conseils personnalisés, une service client dédié et une expérience d'achat sécurisée.<br>
+            Notre objectif est de vous accompagner dans votre parcours musical, en vous aidant à trouver l'instrument idéal.<br><br>
+            Livraison rapide, paiement sécurisé et une communauté de passionnés vous attendent.<br>
+            découvrez notre univers et laissez la musique vous guider. 
+        </div>
+        <div id="foote">
+            <div class="footer">
+                <center> <h2 font-family="calibri" font-color="white">Contacter nous via:</h2></center>
+                <i class="fas fa-phone" id="phone">032 14 254 24</i>
+                <i class="fab fa-twitter" id="twitter">Twitter</i>
+                <i class="fab fa-whatsapp" id="whatsapp">033 22 542 12</i>
+                <i class="far fa-paper-plane" id="plane">Telegram 582369-21</i>
+                <i class="fab fa-facebook" id="fb">blaseshop</i>
+            </div>
+        </div>
+    </div>
+</body>
+<script defer src="script.js"></script>
+</html>
